@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "自定义规则下载器",
+    "version": "1.1",
+    "description": "按前缀/后缀/正则规则拦截并下载文件到指定目录",
+    "permissions": [
+        "webRequest",
+        "downloads",
+        "storage"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "icon.png"
+    },
+    "icons": {
+        "128": "icon.png"
+    }
+}

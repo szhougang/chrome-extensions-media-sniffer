@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 背景圆角矩形 -->
+  <rect x="4" y="4" width="120" height="120" rx="24" fill="#4A90E2" />
+  
+  <!-- 下载箭头 -->
+  <path d="M64 24 L64 72" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <path d="M38 52 L64 78 L90 52" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- 底部横线（代表下载托盘） -->
+  <path d="M32 88 L96 88" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  
+  <!-- 右上角的小雷达/嗅探点 -->
+  <circle cx="96" cy="32" r="12" fill="#FFD700" />
+  <circle cx="96" cy="32" r="6" fill="#FF8C00" />
+</svg>
