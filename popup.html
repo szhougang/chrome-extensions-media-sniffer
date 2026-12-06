@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <style>
         body {
-            width: 320px;
+            width: 360px;
             padding: 15px;
             font-family: sans-serif;
         }
@@ -106,10 +106,13 @@
 <body>
     <label>匹配方式</label>
 
-    <!-- 替换为单选框按钮组 -->
+    <!-- 单选框按钮组：前缀 / 包含 / 后缀 / 正则 -->
     <div class="radio-group" id="matchTypeGroup">
         <input type="radio" id="typePrefix" name="matchType" value="prefix" checked>
         <label for="typePrefix">前缀</label>
+
+        <input type="radio" id="typeContain" name="matchType" value="contain">
+        <label for="typeContain">包含</label>
 
         <input type="radio" id="typeSuffix" name="matchType" value="suffix">
         <label for="typeSuffix">后缀</label>
@@ -119,7 +122,7 @@
     </div>
 
     <label for="patternInput">匹配规则</label>
-    <input type="text" id="patternInput" placeholder="例如: https://aa/aa/ 或 .ts 或 \.ts\?.*" />
+    <input type="text" id="patternInput" placeholder="例如: https://aa/aa/ 或 /video/ 或 .ts 或 \.ts\?.*" />
 
     <label for="folderInput">保存目录（浏览器下载目录下的子文件夹）</label>
     <input type="text" id="folderInput" placeholder="例如: MyVideos" value="MediaSniffer" />

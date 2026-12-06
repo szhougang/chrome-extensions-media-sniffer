@@ -57,6 +57,9 @@ function isMatch(url) {
         case 'prefix':
             return lowerUrl.startsWith(lowerPattern);
 
+        case 'contain':
+            return lowerUrl.includes(lowerPattern);
+
         case 'suffix':
             return lowerUrl.endsWith(lowerPattern);
 
